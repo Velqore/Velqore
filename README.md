@@ -8,10 +8,26 @@
 -->
 
 <p align="center">
-  <h3 align="center">Wanna Grow with the World.</h3>
-<a href = "https://github.com/Velqore"><img src = "https://cardivo.vercel.app/api?name=Velqore&description=A%20NOOB%20CODER%20ALWAYS%20IN%20SEARCH%20OF%20NEW%20THINGS&image=https://i.pinimg.com/736x/55/1e/82/551e826553ed3447efc33fa0df2ac6a6.jpg&backgroundColor=%23ecf0f1&github=Velqore&pattern=topography&colorPattern=%23eaeaea"/><a>
-<br><p align='center'><img src="https://komarev.com/ghpvc/?username=Velqore&label=Total%20Profile%20Visitor&color=071A2C&style=for-the-badge" alt="Velqore" />
+<h3 align="center">Wanna Grow with the World.</h3>
+
+
+
+<p align="center">
+  <a href="https://github.com/Velqore">
+    <img
+      src="https://terminal-identity-opal.vercel.app/api?name=Velqore&role=NOOB%20CODER&tagline=Always%20in%20search%20of%20new%20things.&username=Velqore&theme=obsidian/graphite&pattern=grid&motion=scan&width=1000&height=420"
+      width="100%"
+      alt="Velqore Developer Card"
+    />
+  </a>
 </p>
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=Velqore&label=PROFILE%20VIEWS&color=8b5cf6&style=for-the-badge"
+    alt="Profile Views"
+  />
+</p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%5B+ACCESS+GRANTED+%5D;%3E+Welcome+to+Velqore%27s+Cyber+Lair+%3C;Cybersecurity+%7C+DevOps+%7C+Full+Stack;%24+sudo+rm+-rf+limitations%2F;Code.+Infiltrate.+Dominate." alt="Typing Animation" />
