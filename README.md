@@ -34,8 +34,8 @@
 ---
 
 <p align="center">
-
-```sh
+  
+```
 ╔══════════════════════════════════════════════════════╗
 ║                  SYSTEM TERMINAL v2.6                ║
 ╠══════════════════════════════════════════════════════╣
@@ -46,10 +46,11 @@
 ║  MISSION  »  Break it. Fix it. Own it.               ║
 ╚══════════════════════════════════════════════════════╝
 ```
-
 </p>
 
-> ```diff
+<p align="center">
+  
+> ```
 > + [SYS]  Core modules: ONLINE
 > + [NET]  Intrusion detection: ACTIVE
 > + [OPS]  Stealth protocol: ENGAGED
@@ -57,11 +58,15 @@
 > - [WARN] Unauthorized access will be logged, traced, and terminated.
 > ```
 
----
+</p>
 
+---
+<p align="center">
+  
 ## 🦾 OPERATOR FILE
 
 ```yaml
+
 ┌─[ VELQORE :: OPERATOR DOSSIER ]──────────────────────────────┐
 │                                                               │
 │  alias       : Velqore                                        │
@@ -79,11 +84,11 @@
 │                                                               │
 └───────────────────────────────────────────────────────────────┘
 ```
+</p>
 
 ---
 
 ## 🛠️ CYBER TOOLKIT
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,rust,go,js,ts,bash&theme=dark" /><br/>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,aws,git,github&theme=dark" /><br/>
