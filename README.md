@@ -42,12 +42,6 @@
 
 ---
 
-<div align="center">
-  <img src="https://media.tenor.com/G4GdvEotPhoAAAAi/web-hack-hacker.gif" width="340" alt="Matrix Hacker Animation"/>
-</div>
-
----
-
 <p align="center">
 
 ```sh
