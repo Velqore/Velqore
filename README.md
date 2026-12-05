@@ -169,9 +169,6 @@ drwxr-x--- velqore  velqore  Hackthcamera/
   <img src="./assets/top-langs.svg" alt="Top Languages" height="200"/>
 </p>
 <p align="center">
-  <img src="./assets/streak.svg" alt="GitHub Streak"/>
-</p>
-<p align="center">
   <img src="./assets/activity.svg" alt="Contribution Activity Graph"/>
 </p>
 
@@ -238,10 +235,6 @@ echo "[GITHUB]      https://github.com/Velqore"
 </details>
 
 ---
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:0d1117&height=120&section=footer&text=ELITE+HACKER+MODE+ENGAGED&fontSize=22&fontColor=00FF41&fontAlignY=65&animation=fadeIn&stroke=00FF41&strokeWidth=1"/>
-</p>
 
 <p align="center">
   <i>// end of file — you were never here.</i>
