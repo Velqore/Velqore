@@ -1,12 +1,10 @@
 <p align="center">
 <h3 align="center">Wanna Grow with the World.</h3>
 
-
-
 <p align="center">
-  <a href="https://github.com/Velqore">
+  <a href="https://github.com/Velqore/">
     <img
-      src="https://terminal-identity-opal.vercel.app/api?name=Velqore&role=NOOB%20CODER&tagline=Always%20in%20search%20of%20new%20things.&username=Velqore&theme=obsidian/graphite&pattern=grid&motion=scan&width=1000&height=420"
+      src="https://terminal-identity-opal.vercel.app/api?name=Velqore&role=NOOB%20CODER&tagline=Always%20in%20search%20of%20new%20things.&username=Velqore&theme=obsidian/graphite&pattern=grid&motion=scan&width=1000&height=430"
       width="100%"
       alt="Velqore Developer Card"
     />
