@@ -153,7 +153,7 @@ drwxr-x--- velqore  velqore  Hackthcamera/
 | [**Velqore/Velqore**](https://github.com/Velqore/Velqore) | Core operator profile — cyber solutions & identity | Markdown · CI/CD | ![Active](https://img.shields.io/badge/ACTIVE-00FF41?style=flat-square) |
 | [**PhantomTrace**](https://github.com/Velqore/phantomtrace) | Modular anti-forensics toolkit: secure deletion, timestamp manipulation & advanced privacy encryption | Python · AES-256 · GPL-3.0 | ![Active](https://img.shields.io/badge/ACTIVE-00FF41?style=flat-square) |
 | [**MyForever**](https://github.com/Velqore/MyForever) | Romantic personalised love website with animations, photo gallery, typewriter letter & music player | Node.js · Express · HTML/CSS | ![Active](https://img.shields.io/badge/ACTIVE-00FF41?style=flat-square) |
-| [**NumberInfo**](https://github.com/Velqore/numberinfo) | OSINT information-gathering framework for scanning & identifying phone numbers worldwide | Go · REST API · Docker | ![Active](https://img.shields.io/badge/ACTIVE-00FF41?style=flat-square) |
+| [**CyberRepo**](https://github.com/Velqore/CyberRepo) | Multi-Ecosystem Developer Vault & Intelligence Radar across AI & Agents, Cybersecurity & Red Team, Digital Forensics, Full Stack Web, DevOps & Cloud, and Systems Engineering. Communities                         | Node.js · Express · HTML/CSS | ![Active](https://img.shields.io/badge/ACTIVE-00FF41?style=flat-square) |
 | [**Hackthcamera**](https://github.com/Velqore/Hackthcamera) | Social-engineering phishing tool that captures a target's front camera via fake browser permission pages | PHP · Bash · HTML | ![WIP](https://img.shields.io/badge/WIP-FFB800?style=flat-square) |
 
 </p>
